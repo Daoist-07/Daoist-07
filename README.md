@@ -3,12 +3,11 @@
 <h1 align="center"> 0xGutzzz</h1>
 
 <p align="center">
-Smart Contract Security Researcher 
+Smart Contract Security Researcher
 </p>
 
 <p align="center">
- Warden at Code4rena, Guard at DualGuards,
-14 H/M s found so far with $1.7K+ in earnings
+Code4rena Warden · DualGuard
 </p>
 
 ---
@@ -49,14 +48,15 @@ Under Construction 👷🏻‍♂️
 | Platform | Findings | Rank |
 |---------|---------|------|
 | Sherlock | 1 H  | Top 25 in the Crestal Network Contest |
-| Code4rena | 2 H / 1 M | 146th rank on the 90 day leaderboard |
-| DualGaurds | 8H / 2M | 👷🏻‍♂️ |
+| Code4rena | GTE Perps & Launchpad: 1 H<br>Garden: 1 M | 146th rank on the 90-day leaderboard |
+| DualGuard | 8 H / 2 M | 👷🏻‍♂️ |
 
 ---
 
 ## Skills
 
-- Solidity / Foundry / Hardhat / Python / JavaScript
+- Solidity / Foundry / Hardhat / Slither / Echidna
+- Python / JavaScript
 - DeFi protocol design review
 - Invariant testing
 - Formal reasoning & attack surface analysis
