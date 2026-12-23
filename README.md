@@ -34,6 +34,10 @@ Code4rena Warden · DualGuard
 | 4 | 12.2025 | [GardenFi](https://x.com/gardenfi) | Bridge | 1M | [📄](https://code4rena.com/reports/2025-11-garden) | Solidity, Cairo, Rust |
 | 5 | 12.2025 | [AlignerZ](https://x.com/AlignerZ_Labs) | NFTs & Vesting | 8H/1M | 👷🏻‍♂️ |  Solidity |
 | 6 | 01.2026 | [AlignerZ](https://x.com/AlignerZ_Labs) | NFTs & Vesting | 1M | [📄](https://github.com/dualguard/2026-01-pre-launch-bug-bounty-alignerz/issues/25) | Solidity |
+| 7 | 09.2025 | Bid Beasts | First Flight | Findings | [📄](https://github.com/Daoist-07/Audit-Reports/blob/main/findings/Bid-Beasts-Firstflight-Findings.pdf) | Solidity |
+| 8 | 09.2025 | Eggstravaganza | First Flight | Findings | [📄](https://github.com/Daoist-07/Audit-Reports/blob/main/findings/Eggstravaganza-Report.pdf) | Solidity |
+| 9 | 09.2025 | Inheritable Smart Contract Wallet | First Flight | Findings | [📄](https://github.com/Daoist-07/Audit-Reports/blob/main/findings/Inheritable-Smart-Contract-Wallet-Firstflight-Report.pdf) | Solidity |
+| 10 | 09.2025 | Password Store | Training Audit | Findings | [📄](https://github.com/Daoist-07/Audit-Reports/blob/main/findings/Password-Store-Reports.pdf) | Solidity |
 
 ---
 
@@ -47,7 +51,7 @@ Under Construction 👷🏻‍♂️
 
 | Platform | Findings | Rank |
 |---------|---------|------|
-| Sherlock | 1 H  | Top 25 in the Crestal Network Contest |
+| [Sherlock](https://audits.sherlock.xyz/watson/Gutzzz) | 1 H: Crestal Network | Top 25 in the Crestal Network Contest |
 | Code4rena | GTE Perps & Launchpad: 1 H<br>Garden: 1 M | 146th rank on the 90-day leaderboard |
 | DualGuard | 8 H / 2 M | 👷🏻‍♂️ |
 
